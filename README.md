@@ -83,10 +83,11 @@ This project performs Supervised Fine-Tuning (SFT) of a pretrained GPT-2 model o
 - Format: Instruction → Input → Response
 
 **Architecture**
-- Pretrained GPT-2 (decoder-only Transformer)
-- Token embeddings + positional embeddings
-- Causal self-attention with masking
-- Language modeling head for token prediction
+- Instruction-Tuned Data Pipeline
+- Custom Alpaca Dataset Loader
+- GPT-2 Model Core with Extended Vocabulary
+- Mixed-Precision Training Engine
+- Training, Evaluation & Checkpointing Loop
 
 **Training Details**
 - Loss: CrossEntropyLoss 
