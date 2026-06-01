@@ -93,7 +93,7 @@ This project performs Supervised Fine-Tuning (SFT) of a pretrained GPT-2 model o
 - Loss: CrossEntropyLoss 
 - Optimizer: AdamW
 - Learning Rate: 5e-5
-- Epochs: 1
+- Epochs: 01
 - Mixed Precision: Enabled (faster + memory efficient)
 
 **Prompt Design**
